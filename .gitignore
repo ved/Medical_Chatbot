@@ -1,0 +1,4 @@
+*.sh
+miniconda3/
+__pycache__/
+.env
